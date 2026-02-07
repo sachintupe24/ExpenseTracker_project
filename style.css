@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Section */
+.header {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Summary Cards Section */
+.summary {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 25%;
+    text-align: center;
+}
+
+/* Expense Categories Section */
+.categories {
+    background-color: rgb(159, 221, 236);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.category {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Recent Transactions Section */
+.transactions {
+    background-color: rgb(159, 221, 236);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.transaction-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* Make pointer cursor on cards and divs */
+.card, .category, .transaction-card {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover shadow effect for summary cards */
+.card:hover {
+    background-color: #e3f2fd;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    transform: scale(1.03);
+}
+
+/* Hover effect for categories */
+.category:hover {
+    background-color: #f1f8e9;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.15);
+}
+
+/* Hover effect for transaction cards */
+.transaction-card:hover {
+    background-color: #fff3e0;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    transform: translateY(-3px);
+}
